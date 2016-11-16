@@ -39,3 +39,7 @@ Full Exception은 다음과 같다.
 
 `<application
     android:name=".ApplicationManager"`
+
+
+
+<출처> http://akaisun.tistory.com/21
