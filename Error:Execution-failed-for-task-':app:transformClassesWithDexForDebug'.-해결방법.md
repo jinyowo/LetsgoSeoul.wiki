@@ -41,5 +41,15 @@ Full Exception은 다음과 같다.
     android:name=".ApplicationManager"`
 
 
+***
+
++ dex option 추가
+dexOptions{
+        javaMaxHeapSize = "4g"
+
+    }
+
+
+
 
 <출처> http://akaisun.tistory.com/21
