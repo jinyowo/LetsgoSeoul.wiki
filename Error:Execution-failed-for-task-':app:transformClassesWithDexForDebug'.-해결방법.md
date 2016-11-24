@@ -43,11 +43,10 @@ Full Exception은 다음과 같다.
 
 ***
 
-+ dex option 추가
+(+) dex option 추가<br>
 dexOptions{
         javaMaxHeapSize = "4g"
-
-    }
+}
 
 
 
