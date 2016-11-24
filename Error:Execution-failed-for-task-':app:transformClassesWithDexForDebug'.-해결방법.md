@@ -52,3 +52,4 @@ dexOptions{
 
 
 <출처> http://akaisun.tistory.com/21
+<안드로이드 답변> https://developer.android.com/studio/build/multidex.html?hl=ko
